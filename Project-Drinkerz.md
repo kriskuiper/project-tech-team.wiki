@@ -2,7 +2,7 @@
 
 ## Choosing the Repository
 
-We chose Kris' repository because he had made the most project on his idividual project.
+We chose Kris' repository because he had made the most progress on his idividual project.
 Kris made a lot of functions we could use in our team project and explained how they worked and the thoughtprocess behind it.
 
 For every function/feature we made we created a new branches.
